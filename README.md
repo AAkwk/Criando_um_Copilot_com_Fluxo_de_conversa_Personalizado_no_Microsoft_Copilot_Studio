@@ -1,6 +1,6 @@
 # Desafio do Bootcamp Suzano Python Developer
-## Resumo "Criando um Copilot com Fluxo de conversa Personalizado no Microsoft Copilot Studio".
-### 1. Criar um Copilot em Branco
+## Resumo "Criando um Copiloto com Fluxo de conversa Personalizado no Microsoft Copilot Studio".
+### 1. Criar um Copiloto em Branco
 - Acesse o [Microsoft Copilot Studio](https://copilotstudio.microsoft.com/).
 - Dentro de "Agents", clica no botão "+ New agent".
 - Define o Name, Description e Instructions.
